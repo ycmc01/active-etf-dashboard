@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { AggregateFlow } from "./components/AggregateFlow";
+import { MacroIndustryIndicator } from "./components/MacroIndustryIndicator";
 import { MacroOverview } from "./components/MacroOverview";
 import { SignalRadar } from "./components/SignalRadar";
 import { SingleEtfDeepDive } from "./components/SingleEtfDeepDive";
@@ -9,6 +10,7 @@ const TABS = [
   { id: "flow", label: "2. 總體大買大賣", node: <AggregateFlow /> },
   { id: "etf", label: "3. 單檔 ETF 深度透視", node: <SingleEtfDeepDive /> },
   { id: "signal", label: "4. 關鍵異動訊號", node: <SignalRadar /> },
+  { id: "industry", label: "5. 總經細產業指標", node: <MacroIndustryIndicator /> },
 ] as const;
 
 export default function App() {
